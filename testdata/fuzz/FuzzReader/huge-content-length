@@ -1,0 +1,2 @@
+go test fuzz v1
+[]byte("WARC/1.1\r\nWARC-Type: metadata\r\nWARC-Record-ID: <urn:uuid:1>\r\nWARC-Date: 2026-09-26T06:00:00Z\r\nContent-Length: 9223372036854775807\r\n\r\nhi\r\n\r\n")
